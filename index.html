@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>SKY LEAP - 空を跳べ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div><span class="label">SCORE</span><span id="score">0</span></div>
+    <div id="combo"></div>
+    <div><span class="label">BEST</span><span id="best">0</span></div>
+  </div>
+  <div id="power"></div>
+  <div id="stock"></div>
+  <button id="shot" type="button">🎯 長押し (B)</button>
+  <button id="car" type="button">🚗 車を出す</button>
+  <button id="mute" type="button">♪ ON</button>
+
+  <div id="overlay">
+    <h1 id="title">SKY LEAP</h1>
+    <p id="message">空の道を駆けぬけ、跳べ！</p>
+    <ul>
+      <li>ジャンプ（2段まで）：スペース / ↑ / タップ</li>
+      <li>左右移動：← → / 左右スワイプ</li>
+      <li>急降下：↓ / 下スワイプ</li>
+      <li>車：↓＋ジャンプ同時押し（スマホはボタン）</li>
+      <li>★無敵（2個で巨大化）　≫加速（3個で無敵）</li>
+      <li>翼＝超加速で飛行（羽根1個で↑1段 / ↓で下降）</li>
+    </ul>
+    <button id="start" type="button">スタート</button>
+  </div>
+
+  <div id="debug">
+    <h2>デバッグモード</h2>
+    <button id="debug-boss2" type="button">地底人Lv2戦から開始（ホーミー所持）</button>
+    <button id="debug-boss3" type="button">地底人Lv3戦から開始（ホーミー所持）</button>
+    <button id="debug-boss4" type="button">地底人Lv4戦から開始（ホーミー所持）</button>
+    <button id="debug-close" type="button">戻る</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
